@@ -1,0 +1,4 @@
+ID,rawCode,rawDescription,manufacturedMaterial_ID,createdAt,createdBy,modifiedAt,modifiedBy
+R1,RM2001,High Carbon Steel,M1,2025-01-12T09:45:00Z,admin,2025-01-12T09:45:00Z,admin
+R2,RM2002,Industrial Lubricant,M1,2025-01-12T10:00:00Z,admin,2025-01-12T10:00:00Z,admin
+R3,RM2003,Aluminium Casting,M2,2025-01-12T10:15:00Z,admin,2025-01-12T10:15:00Z,admin

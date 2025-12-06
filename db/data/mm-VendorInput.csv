@@ -1,0 +1,4 @@
+ID,rawMaterial_ID,vendorName,vendorRating,vendorPrice,createdAt,createdBy,modifiedAt,modifiedBy
+V1,R1,Tata Steel Ltd,5,125.50,2025-01-13T08:30:00Z,admin,2025-01-13T08:30:00Z,admin
+V2,R2,Castrol Industrial,4,89.90,2025-01-13T08:45:00Z,admin,2025-01-13T08:45:00Z,admin
+V3,R3,Hindalco Industries,5,145.75,2025-01-13T09:00:00Z,admin,2025-01-13T09:00:00Z,admin
